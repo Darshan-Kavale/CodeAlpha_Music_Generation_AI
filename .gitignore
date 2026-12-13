@@ -1,0 +1,14 @@
+
+.venv/
+__pycache__/
+*.tmp
+*.pyc
+.DS_Store
+.streamlit/secrets.toml
+
+models/backups/
+models/training.log
+models/training_status.json
+
+output/melody_*
+assets/soundfonts/*.sf2

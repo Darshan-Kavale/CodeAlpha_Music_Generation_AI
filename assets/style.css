@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@500;700&display=swap');
+h1,h2,h3{font-family:'Sora',system-ui,sans-serif;letter-spacing:-.02em}
+.block-container{max-width:1100px;padding-top:3.5rem}
+.hero{padding:1.6rem 1.8rem;border-radius:18px;background:linear-gradient(120deg,#3b2a86,#1d3d8f);margin-bottom:1rem}
+.hero h1{margin:0;padding:0;color:#fff}.hero p{margin:.5rem 0 0;max-width:65ch;color:#dbe0ff}
+.stButton button{transition:transform .15s}.stButton button:hover{transform:translateY(-1px)}
+.stButton button[kind=primary]{background:linear-gradient(90deg,#7c3aed,#2563eb);border:0}
+.roll{background:#141931;border-radius:12px;width:100%;animation:reveal .8s ease-out}
+@keyframes reveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@media(prefers-reduced-motion:reduce){.roll{animation:none}.stButton button{transition:none}}
